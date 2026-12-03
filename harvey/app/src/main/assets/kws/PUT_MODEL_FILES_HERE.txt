@@ -1,0 +1,11 @@
+This folder is intentionally empty of model binaries in the delivered project.
+
+Required files (see docs/WAKE_WORD_SETUP.md for exact steps):
+  encoder.onnx
+  decoder.onnx
+  joiner.onnx
+  tokens.txt
+  keywords.txt
+
+Until these are present, HarveyKwsEngine.initialize() will fail cleanly and the app's
+notification will say "Wake-word model missing" instead of silently pretending to listen.

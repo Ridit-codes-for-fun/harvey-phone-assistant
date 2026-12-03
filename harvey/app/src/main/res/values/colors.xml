@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimalist, futuristic, premium: near-black base, single cyan accent -->
+    <color name="harvey_bg">#0A0D12</color>
+    <color name="harvey_surface">#12161D</color>
+    <color name="harvey_accent">#4DE8E0</color>
+    <color name="harvey_accent_dim">#1F3B3A</color>
+    <color name="harvey_text_primary">#EAF2F2</color>
+    <color name="harvey_text_secondary">#8A9499</color>
+    <color name="harvey_error">#FF6B6B</color>
+</resources>
